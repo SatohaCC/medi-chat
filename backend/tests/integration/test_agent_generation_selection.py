@@ -189,7 +189,6 @@ def test_websocket_uses_fresh_openai_clients_for_sequential_agent_requests(
         sync_clients.append(http_client)
         return http_client
 
-    openai_client_utils._cached_async_httpx_client.cache_clear()
     openai_client_utils._cached_sync_httpx_client.cache_clear()
     monkeypatch.setattr(
         openai_client_utils, "_build_async_httpx_client", build_async_http_client
@@ -279,5 +278,4 @@ def test_websocket_uses_fresh_openai_clients_for_sequential_agent_requests(
         asyncio.run(close_async_clients())
         for http_client in sync_clients:
             http_client.close()
-        openai_client_utils._cached_async_httpx_client.cache_clear()
         openai_client_utils._cached_sync_httpx_client.cache_clear()
