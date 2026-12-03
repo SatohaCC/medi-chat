@@ -1166,7 +1166,7 @@ def test_import_linter_contracts_detect_submodule_violations() -> None:
 
     import grimp
     from importlinter.application.use_cases import (
-        _register_contract_types,
+        _register_built_in_contract_types,
         read_user_options,
     )
     from importlinter.configuration import configure
@@ -1176,7 +1176,7 @@ def test_import_linter_contracts_detect_submodule_violations() -> None:
     user_options = read_user_options(
         config_filename=str(BACKEND_ROOT / "pyproject.toml")
     )
-    _register_contract_types(user_options)
+    _register_built_in_contract_types()
     base_graph = grimp.build_graph("backend")
     contracts = {
         c["name"]: registry.get_contract_class(c["type"])(
