@@ -89,7 +89,7 @@ httpcore2==2.13.1 ; sys_platform != 'emscripten'
     # via httpx2
 httptools==0.8.0
     # via uvicorn
-httpx==0.28.1
+httpx==0.29.0
     # via
     #   fastapi
     #   fastapi-cloud-cli
