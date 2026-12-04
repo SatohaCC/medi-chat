@@ -274,7 +274,7 @@ typer==0.27.2
     # via
     #   fastapi-cli
     #   fastapi-cloud-cli
-typesafe-sdk==0.7.5
+typesafe-sdk==0.7.6
     # via medi-chat-backend
 typing-extensions==4.16.0
     # via
