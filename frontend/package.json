@@ -50,7 +50,7 @@
     "@biomejs/biome": "2.6.10",
     "@playwright/test": "^1.65.1",
     "@storybook/nextjs-vite": "^11.0.2",
-    "@storybook/react": "^10.6.9",
+    "@storybook/react": "^11.0.2",
     "@stylexjs/babel-plugin": "0.19.2",
     "@stylexjs/eslint-plugin": "0.19.2",
     "@stylexjs/postcss-plugin": "0.19.2",
