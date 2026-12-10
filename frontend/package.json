@@ -32,7 +32,7 @@
     "@json-render/core": "^0.23.2",
     "@json-render/react": "^0.23.2",
     "@react-spectrum/ai": "0.6.0",
-    "@react-spectrum/s2": "1.8.2",
+    "@react-spectrum/s2": "1.9.0",
     "@stylexjs/stylex": "0.19.2",
     "lucide-react": "^1.87.0",
     "next": "16.5.0",

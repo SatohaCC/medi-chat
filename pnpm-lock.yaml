@@ -184,8 +184,8 @@ importers:
         specifier: 0.6.0
         version: 0.6.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@react-spectrum/s2':
-        specifier: 1.8.2
-        version: 1.8.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: 1.9.0
+        version: 1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@stylexjs/stylex':
         specifier: 0.19.2
         version: 0.19.2
@@ -1276,12 +1276,6 @@ packages:
 
   '@react-spectrum/ai@0.6.0':
     resolution: {integrity: sha512-+QPuXV0DFjCQrkrha0POKP7hJ3mAIpNp93CKJ/x1eFzHMZI2hCsUcpyGNwwUtRNbJ879AluIDaI42mjz1Pf5PQ==}
-    peerDependencies:
-      react: ^19.0.0-rc.1
-      react-dom: ^19.0.0-rc.1
-
-  '@react-spectrum/s2@1.8.2':
-    resolution: {integrity: sha512-mr136V8BTUxGKd1lLK4PAf9CMuo4Ak5+Sj9LIUDjcExWzylC7vnUU7CigVM2Gl0Yg5iSDmegyfDWhlqzA7/eOw==}
     peerDependencies:
       react: ^19.0.0-rc.1
       react-dom: ^19.0.0-rc.1
@@ -3714,18 +3708,6 @@ snapshots:
       react-stately: 3.52.0(@types/react@19.3.3)(react@19.3.1)
     transitivePeerDependencies:
       - '@types/react'
-
-  '@react-spectrum/s2@1.8.2(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
-    dependencies:
-      '@internationalized/date': 3.12.4
-      '@internationalized/number': 3.6.9
-      '@parcel/macros': 2.16.4
-      '@react-types/shared': 3.37.0(react@19.3.1)
-      react: 19.3.1
-      react-aria: 3.53.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      react-aria-components: 1.22.1(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      react-dom: 19.3.1(react@19.3.1)
-      react-stately: 3.51.0(react@19.3.1)
 
   '@react-spectrum/s2@1.9.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
