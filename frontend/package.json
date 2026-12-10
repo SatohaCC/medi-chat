@@ -17,7 +17,7 @@
     "test": "node --test \"features/**/*.test.mjs\" \"shared/**/*.test.mjs\" \"scripts/**/*.test.mjs\"",
     "dev": "next dev",
     "dev:frontend": "next dev",
-    "build": "next build",
+    "build": "node scripts/log-build-version.mjs && next build",
     "lint": "biome lint .",
     "lint:boundaries": "node scripts/shared-boundaries.mjs",
     "lint:stylex": "eslint --config eslint.stylex.config.mjs --no-error-on-unmatched-pattern app/**/*.ts app/**/*.tsx features/**/*.ts features/**/*.tsx shared/**/*.ts shared/**/*.tsx styles/**/*.ts",
