@@ -80,7 +80,8 @@ export function TokenPromptInput({
   const [dismissedContent, setDismissedContent] = useState<string | null>(null);
   const content = serialize(value).trim();
   const tooLong = Array.from(content).length > maxLength;
-  const blocked = disabled || isStreaming || !canSend || !content || tooLong;
+  const isInputDisabled = disabled || isStreaming;
+  const blocked = isInputDisabled || !canSend || !content || tooLong;
 
   const [, startTransition] = useTransition();
   const [transitionQuery, setTransitionQuery] = useState("");
@@ -113,9 +114,15 @@ export function TokenPromptInput({
       const textbox = containerRef.current.querySelector('[role="textbox"]');
       if (textbox) {
         textbox.setAttribute("aria-label", accessibleLabel);
+        // Sync disabled attributes directly in addition to TokenFieldContext in case
+        // @react-spectrum/ai resolves a different react-aria-components instance.
+        textbox.setAttribute("aria-disabled", String(isInputDisabled));
+        if (textbox instanceof HTMLElement) {
+          textbox.contentEditable = isInputDisabled ? "false" : "true";
+        }
       }
     }
-  }, [accessibleLabel]);
+  }, [accessibleLabel, isInputDisabled]);
 
   const updateQueryTransition = useCallback(
     (query: string) => {
@@ -222,7 +229,7 @@ export function TokenPromptInput({
         isGenerating={isStreaming}
         aiDisclaimer=""
       >
-        <TokenFieldContext.Provider value={{ isDisabled: disabled || isStreaming }}>
+        <TokenFieldContext.Provider value={{ isDisabled: isInputDisabled }}>
           <PromptTokenField
             completionTrigger={/[@＠]/}
             renderCompletions={renderCompletions}
