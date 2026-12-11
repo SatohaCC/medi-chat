@@ -132,7 +132,7 @@ langchain-core==1.9.2
     #   langgraph-sdk
 langchain-google-genai==4.5.4
     # via medi-chat-backend
-langchain-openai==1.8.7
+langchain-openai==1.8.8
     # via medi-chat-backend
 langchain-protocol==0.0.22
     # via
