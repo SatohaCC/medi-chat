@@ -823,11 +823,11 @@ wheels = [
 
 [[package]]
 name = "janome"
-version = "0.5.2"
+version = "0.5.3"
 source = { registry = "https://pypi.org/simple" }
-sdist = { url = "https://files.pythonhosted.org/packages/86/59/ef5c4e60aa5452368a19f55c8f3b86ebe675ac60a695194c1ffe322fdbae/janome-0.5.2.tar.gz", hash = "sha256:53ba04aa68f0a35410db418936460ab66764ac5621c655080c5f5a58b99f83ed", size = 19384089, upload-time = "2026-11-10T10:04:37.445Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/08/55/26e3e008057dcfeb63e79f65c23774daf3003cea4a1aa0a9abe309b4c07f/janome-0.5.3.tar.gz", hash = "sha256:2930821bdffb275a2cef96b7e81e792545813f59a4d1437623cd470870314e23", size = 19384258, upload-time = "2026-12-13T10:27:29.638Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/b7/12/0866314fafc3e2a9f24ec2093b7a1524ce5df751f5447c9fd83b6650b900/janome-0.5.2-py3-none-any.whl", hash = "sha256:216c78e3f24ae5f25a20a5e3b4386432f4b85b3a4c367fb485dd849b866ce1eb", size = 19650947, upload-time = "2026-11-10T10:04:30.285Z" },
+    { url = "https://files.pythonhosted.org/packages/64/8d/3a54ea3de3a402fad157972970b329f57455e5a4ca3d27aa0f7b341a8045/janome-0.5.3-py3-none-any.whl", hash = "sha256:1a417024a3d406d4136245740a575dee58e9c951407d920738a2195c5e2aca24", size = 19651135, upload-time = "2026-12-13T10:27:23.51Z" },
 ]
 
 [[package]]
