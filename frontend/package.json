@@ -48,7 +48,7 @@
   "devDependencies": {
     "@babel/runtime": "^8.1.5",
     "@biomejs/biome": "2.6.10",
-    "@playwright/test": "^1.65.2",
+    "@playwright/test": "^1.66.1",
     "@storybook/nextjs-vite": "^11.0.7",
     "@storybook/react": "^11.0.7",
     "@stylexjs/babel-plugin": "0.19.2",
